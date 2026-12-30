@@ -3,16 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\Leandro\\source\\repos\\GlobalFx_NET10\\GlobalFx\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EEAA0AB1-EB40-0A9D-543B-460EA740FC8B}|GlobalFx.Application\\GlobalFx.Application.csproj|c:\\users\\leandro\\source\\repos\\globalfx_net10\\globalfx\\globalfx.application\\usecases.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EEAA0AB1-EB40-0A9D-543B-460EA740FC8B}|GlobalFx.Application\\GlobalFx.Application.csproj|solutionrelative:globalfx.application\\usecases.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{141866D6-304E-D056-ECA1-B97BC2538F57}|GlobalFx.Presentation\\GlobalFx.Presentation.csproj|c:\\users\\leandro\\source\\repos\\globalfx_net10\\globalfx\\globalfx.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141866D6-304E-D056-ECA1-B97BC2538F57}|GlobalFx.Presentation\\GlobalFx.Presentation.csproj|solutionrelative:globalfx.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EEAA0AB1-EB40-0A9D-543B-460EA740FC8B}|GlobalFx.Application\\GlobalFx.Application.csproj|c:\\users\\leandro\\source\\repos\\globalfx_net10\\globalfx\\globalfx.application\\ports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EEAA0AB1-EB40-0A9D-543B-460EA740FC8B}|GlobalFx.Application\\GlobalFx.Application.csproj|solutionrelative:globalfx.application\\ports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{EEAA0AB1-EB40-0A9D-543B-460EA740FC8B}|GlobalFx.Application\\GlobalFx.Application.csproj|c:\\users\\leandro\\source\\repos\\globalfx_net10\\globalfx\\globalfx.application\\usecases.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEAA0AB1-EB40-0A9D-543B-460EA740FC8B}|GlobalFx.Application\\GlobalFx.Application.csproj|solutionrelative:globalfx.application\\usecases.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6ED6ED0-5385-CF48-833C-5B414AB804B3}|GlobalFx.Domain\\GlobalFx.Domain.csproj|c:\\users\\leandro\\source\\repos\\globalfx_net10\\globalfx\\globalfx.domain\\trading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6ED6ED0-5385-CF48-833C-5B414AB804B3}|GlobalFx.Domain\\GlobalFx.Domain.csproj|solutionrelative:globalfx.domain\\trading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{588F6B08-C695-C6D4-455F-E3CCAF851739}|GlobalFx.Infrastructure\\GlobalFx.Infrastructure.csproj|c:\\users\\leandro\\source\\repos\\globalfx_net10\\globalfx\\globalfx.infrastructure\\inmemorystore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{588F6B08-C695-C6D4-455F-E3CCAF851739}|GlobalFx.Infrastructure\\GlobalFx.Infrastructure.csproj|solutionrelative:globalfx.infrastructure\\inmemorystore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141866D6-304E-D056-ECA1-B97BC2538F57}|GlobalFx.Presentation\\GlobalFx.Presentation.csproj|c:\\users\\leandro\\source\\repos\\globalfx_net10\\globalfx\\globalfx.presentation\\inboundadapters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141866D6-304E-D056-ECA1-B97BC2538F57}|GlobalFx.Presentation\\GlobalFx.Presentation.csproj|solutionrelative:globalfx.presentation\\inboundadapters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,19 +34,47 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InboundAdapters.cs",
+              "DocumentMoniker": "C:\\Users\\Leandro\\source\\repos\\GlobalFx_NET10\\GlobalFx\\GlobalFx.Presentation\\InboundAdapters.cs",
+              "RelativeDocumentMoniker": "GlobalFx.Presentation\\InboundAdapters.cs",
+              "ToolTip": "C:\\Users\\Leandro\\source\\repos\\GlobalFx_NET10\\GlobalFx\\GlobalFx.Presentation\\InboundAdapters.cs",
+              "RelativeToolTip": "GlobalFx.Presentation\\InboundAdapters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:32:55.759Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Leandro\\source\\repos\\GlobalFx_NET10\\GlobalFx\\GlobalFx.Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "GlobalFx.Presentation\\Program.cs",
+              "ToolTip": "C:\\Users\\Leandro\\source\\repos\\GlobalFx_NET10\\GlobalFx\\GlobalFx.Presentation\\Program.cs",
+              "RelativeToolTip": "GlobalFx.Presentation\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T16:32:45.363Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "UseCases.cs",
               "DocumentMoniker": "C:\\Users\\Leandro\\source\\repos\\GlobalFx_NET10\\GlobalFx\\GlobalFx.Application\\UseCases.cs",
               "RelativeDocumentMoniker": "GlobalFx.Application\\UseCases.cs",
-              "ToolTip": "C:\\Users\\Leandro\\source\\repos\\GlobalFx_NET10\\GlobalFx\\GlobalFx.Application\\UseCases.cs*",
-              "RelativeToolTip": "GlobalFx.Application\\UseCases.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Leandro\\source\\repos\\GlobalFx_NET10\\GlobalFx\\GlobalFx.Application\\UseCases.cs",
+              "RelativeToolTip": "GlobalFx.Application\\UseCases.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T00:15:54.196Z",
+              "WhenOpened": "2026-12-22T00:18:03.528Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
@@ -46,23 +86,37 @@
               "RelativeDocumentMoniker": "GlobalFx.Application\\Ports.cs",
               "ToolTip": "C:\\Users\\Leandro\\source\\repos\\GlobalFx_NET10\\GlobalFx\\GlobalFx.Application\\Ports.cs",
               "RelativeToolTip": "GlobalFx.Application\\Ports.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAABAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABrAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T00:14:19.976Z",
+              "WhenOpened": "2026-12-22T00:18:01.768Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "InMemoryStore.cs",
               "DocumentMoniker": "C:\\Users\\Leandro\\source\\repos\\GlobalFx_NET10\\GlobalFx\\GlobalFx.Infrastructure\\InMemoryStore.cs",
               "RelativeDocumentMoniker": "GlobalFx.Infrastructure\\InMemoryStore.cs",
               "ToolTip": "C:\\Users\\Leandro\\source\\repos\\GlobalFx_NET10\\GlobalFx\\GlobalFx.Infrastructure\\InMemoryStore.cs",
               "RelativeToolTip": "GlobalFx.Infrastructure\\InMemoryStore.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAA9wBwAAAA+AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T00:12:51.906Z",
+              "WhenOpened": "2026-12-22T00:17:36.482Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Trading.cs",
+              "DocumentMoniker": "C:\\Users\\Leandro\\source\\repos\\GlobalFx_NET10\\GlobalFx\\GlobalFx.Domain\\Trading.cs",
+              "RelativeDocumentMoniker": "GlobalFx.Domain\\Trading.cs",
+              "ToolTip": "C:\\Users\\Leandro\\source\\repos\\GlobalFx_NET10\\GlobalFx\\GlobalFx.Domain\\Trading.cs",
+              "RelativeToolTip": "GlobalFx.Domain\\Trading.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T00:17:30.152Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
