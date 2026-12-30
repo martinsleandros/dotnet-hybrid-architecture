@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "GlobalFx.Presentation": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:61624;http://localhost:61625"
+    }
+  }
+}

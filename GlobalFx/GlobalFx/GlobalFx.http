@@ -1,0 +1,12 @@
+@base = http://localhost:5080
+GET {{base}}/health
+###
+POST {{base}}/trades
+Content-Type: application/json
+
+{"requestId":"fx-1","customerId":"corp-1","amount":1000,"currency":"USD"}
+###
+POST {{base}}/trades
+Content-Type: application/json
+
+{"requestId":"fx-1","customerId":"corp-1","amount":1000,"currency":"USD"}

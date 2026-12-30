@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk.Web"><ItemGroup><ProjectReference Include="../GlobalFx.Application/GlobalFx.Application.csproj" /><ProjectReference Include="../GlobalFx.Infrastructure/GlobalFx.Infrastructure.csproj" /></ItemGroup></Project>

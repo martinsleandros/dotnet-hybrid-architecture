@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><ItemGroup><ProjectReference Include="../GlobalFx.Domain/GlobalFx.Domain.csproj" /></ItemGroup></Project>
